@@ -10,7 +10,7 @@
 window.SITE_CONFIG = {
   brandName: "The Everyday Edit",
   siteUrl: "https://xtex726.github.io/the-everyday-edit/", // live GitHub Pages URL
-  contactEmail: "contact@YOURDOMAIN.com", // update to a real inbox before applying
+  contactEmail: "tglobal42@gmail.com", // update to a real inbox before applying
 
   /* ---- Amazon Associates ---- */
   associatesTag: "YOUR-TAG-20",
