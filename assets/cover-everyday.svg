@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Illustration of an insulated water bottle and tote bag on a teal background">
+  <defs>
+    <linearGradient id="bgE" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9f6f3"/>
+      <stop offset="1" stop-color="#cdeae4"/>
+    </linearGradient>
+    <linearGradient id="bottleE" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#14938a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgE)"/>
+  <circle cx="930" cy="150" r="190" fill="#f8c88a" opacity="0.65"/>
+  <circle cx="930" cy="150" r="120" fill="#f3a85b" opacity="0.55"/>
+  <path d="M0 560 C 260 500, 420 640, 700 590 S 1060 520, 1200 560 L1200 675 L0 675 Z" fill="#0f766e" opacity="0.12"/>
+  <!-- bottle -->
+  <g>
+    <rect x="400" y="190" width="150" height="380" rx="60" fill="url(#bottleE)"/>
+    <rect x="445" y="120" width="60" height="92" rx="20" fill="#0b3f3b"/>
+    <path d="M455 120 C 455 84, 495 84, 495 120" fill="none" stroke="#0b3f3b" stroke-width="18" stroke-linecap="round"/>
+    <rect x="422" y="300" width="106" height="62" rx="18" fill="#ffffff" opacity="0.9"/>
+    <rect x="440" y="318" width="70" height="10" rx="5" fill="#0f766e"/>
+    <rect x="440" y="336" width="46" height="8" rx="4" fill="#0f766e" opacity="0.55"/>
+    <circle cx="520" cy="475" r="34" fill="#ffffff" opacity="0.25"/>
+    <path d="M508 475 L 533 475 M 520 462 L 520 488" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  <!-- tote bag -->
+  <g transform="translate(660 340)">
+    <path d="M40 40 L 260 40 L 285 240 L 15 240 Z" fill="#f3a85b"/>
+    <path d="M90 40 C 90 -40, 210 -40, 210 40" fill="none" stroke="#7c3d0c" stroke-width="16" stroke-linecap="round"/>
+    <rect x="75" y="118" width="150" height="46" rx="10" fill="#fff7ec" opacity="0.9"/>
+    <rect x="98" y="135" width="104" height="12" rx="6" fill="#b45309"/>
+  </g>
+  <!-- sparkles -->
+  <g fill="#0f766e" opacity="0.55">
+    <path d="M250 160 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8z"/>
+    <path d="M1040 400 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z"/>
+    <circle cx="180" cy="380" r="9"/>
+    <circle cx="1010" cy="520" r="7"/>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xtex726.github.io/the-everyday-edit/sitemap.xml

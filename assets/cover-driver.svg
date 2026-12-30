@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Illustration of a road, a phone mounted on a car dashboard, and a jump starter on a blue background">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9eefc"/>
+      <stop offset="1" stop-color="#cfdbf7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgD)"/>
+  <circle cx="980" cy="130" r="150" fill="#f3a85b" opacity="0.55"/>
+  <!-- road -->
+  <path d="M360 675 L 560 210 L 640 210 L 840 675 Z" fill="#2c3448"/>
+  <path d="M600 675 L 598 600 M 597 540 L 595 450 M 594 400 L 592 330 M 591 290 L 590 240" stroke="#f6c67c" stroke-width="14" stroke-linecap="round"/>
+  <path d="M390 675 L 570 235" stroke="#ffffff" stroke-width="8" opacity="0.65"/>
+  <path d="M810 675 L 630 235" stroke="#ffffff" stroke-width="8" opacity="0.65"/>
+  <!-- phone mount -->
+  <g transform="translate(740 120) rotate(6)">
+    <rect x="0" y="0" width="210" height="330" rx="30" fill="#1c2233"/>
+    <rect x="12" y="12" width="186" height="306" rx="22" fill="#1d4ed8"/>
+    <path d="M40 250 C 80 190, 110 220, 140 150 S 185 110, 190 80" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="105" cy="86" r="26" fill="#f6c67c"/>
+    <rect x="44" y="272" width="122" height="12" rx="6" fill="#ffffff" opacity="0.8"/>
+    <rect x="-8" y="330" width="226" height="26" rx="13" fill="#0f172a"/>
+    <rect x="70" y="356" width="66" height="52" rx="12" fill="#334155"/>
+  </g>
+  <!-- jump starter box -->
+  <g transform="translate(120 400)">
+    <rect x="0" y="0" width="220" height="160" rx="26" fill="#1c2233"/>
+    <rect x="24" y="24" width="94" height="40" rx="10" fill="#f6c67c"/>
+    <rect x="26" y="24" width="40" height="40" rx="10" fill="#d9480f"/>
+    <circle cx="160" cy="40" r="12" fill="#4ade80"/>
+    <rect x="24" y="90" width="60" height="44" rx="10" fill="#334155"/>
+    <rect x="104" y="90" width="60" height="44" rx="10" fill="#334155"/>
+    <path d="M40 146 C 30 200, 80 200, 100 236" fill="none" stroke="#1c2233" stroke-width="10" stroke-linecap="round"/>
+    <path d="M170 146 C 180 200, 130 200, 112 236" fill="none" stroke="#d9480f" stroke-width="10" stroke-linecap="round"/>
+    <path d="M100 236 l20 10 -6 -24 z" fill="#d9480f"/>
+    <path d="M112 236 l-20 10 6 -24 z" fill="#1c2233"/>
+  </g>
+  <g fill="#1d4ed8" opacity="0.5">
+    <path d="M170 140 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8z"/>
+    <circle cx="1030" cy="470" r="8"/>
+    <circle cx="300" cy="120" r="7"/>
+  </g>
+</svg>
