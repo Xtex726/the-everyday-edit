@@ -162,8 +162,13 @@
     var validCats = ["all", "everyday", "home", "driver", "tech"];
     if (validCats.indexOf(state.category) === -1) state.category = "all";
 
-    function coverFor(category) {
-      return prefix + "assets/cover-" + category + ".svg";
+    function coverFor(post) {
+      if (post && post.image) return prefix + post.image;
+      return prefix + "assets/cover-" + (post ? post.category : "everyday") + ".svg";
+    }
+
+    function altFor(post) {
+      return post && post.imageAlt ? escapeHtml(post.imageAlt) : "";
     }
 
     function cardHtml(post) {
@@ -173,7 +178,7 @@
         '<article class="post-card cat-' + post.category + '" data-category="' + post.category + '" data-search="' + escapeHtml(haystack) + '">' +
           '<a class="post-thumb" href="' + href + '" aria-hidden="true" tabindex="-1">' +
             '<span class="cat-pill cat-' + post.category + ' post-cat">' + escapeHtml(post.categoryLabel) + "</span>" +
-            '<img src="' + coverFor(post.category) + '" alt="" loading="lazy" width="1200" height="675">' +
+            '<img src="' + coverFor(post) + '" alt="' + altFor(post) + '" loading="lazy" width="1200" height="675">' +
           "</a>" +
           '<div class="post-body">' +
             "<h3><a href=\"" + href + "\">" + escapeHtml(post.title) + "</a></h3>" +
