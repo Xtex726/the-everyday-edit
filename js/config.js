@@ -2,9 +2,8 @@
    THE EVERYDAY EDIT — SITE CONFIG
    ---------------------------------------------------------
    Change your affiliate details HERE and nowhere else.
-   After approval, replace "YOUR-TAG-20" with your real
-   Amazon Associates tracking ID (for example: "mysite-20").
-   Every Amazon link on the site reads this value.
+   Amazon Associates tracking ID (Associate ID issued at signup,
+   2026-12-30) is set below. Every Amazon link reads this value.
    ========================================================= */
 
 window.SITE_CONFIG = {
@@ -13,7 +12,7 @@ window.SITE_CONFIG = {
   contactEmail: "tglobal42@gmail.com", // update to a real inbox before applying
 
   /* ---- Amazon Associates ---- */
-  associatesTag: "YOUR-TAG-20",
+  associatesTag: "theeveryda040-20",
   amazonDomain: "www.amazon.com",
 
   /* ---- Secondary affiliate partners (Impact: Walmart, Target, etc.) ----
